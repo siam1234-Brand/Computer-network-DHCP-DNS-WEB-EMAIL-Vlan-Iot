@@ -7,4 +7,4 @@
 # IoT device network setup with wireless access point, DHCP, and remote monitoring. 
 <img width="951" height="379" alt="image" src="https://github.com/user-attachments/assets/e744225f-5a0c-45b3-84f3-9b2dacb36e79" />
 
-For More detailes And images refer to the [**Project Report**]([/FINAL LAB REPORT.pdf](https://github.com/siam1234-Brand/Computer-network-DHCP-DNS-WEB-EMAIL-Vlan-Iot/blob/main/FINAL%20LAB%20REPORT.pdf)) included in this repository.
+For More detailes And images refer to the [**Report**]([/FINAL LAB REPORT.pdf](https://github.com/siam1234-Brand/Computer-network-DHCP-DNS-WEB-EMAIL-Vlan-Iot/blob/main/FINAL%20LAB%20REPORT.pdf)) included in this repository.
